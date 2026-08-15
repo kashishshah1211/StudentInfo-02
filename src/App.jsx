@@ -1,5 +1,5 @@
 import React from "react";
-import Student from "./student";
+import Student from "./Student";
 
 function App() {
   return (
@@ -16,7 +16,7 @@ function App() {
           rollno="101"
           course="BCA"
           marks="85"
-        />
+        /> 
 
         <Student
           name="Priya Singh"
